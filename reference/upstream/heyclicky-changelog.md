@@ -2,6 +2,38 @@
 
 Recorded by `scripts/upstream-watch.mjs` from https://www.heyclicky.com/changelog and the Sparkle appcast. Newest first.
 
+## v1.1.7 (Sat, 21 Nov 2026 19:14:43 -0800)
+
+Download: https://github.com/farzaa/clicky-releases/releases/download/v1.1.7/HeyClicky.dmg (build 76)
+
+## v1.1.6 (Sat, 21 Nov 2026 17:59:19 -0800)
+
+Download: https://github.com/farzaa/clicky-releases/releases/download/v1.1.6/HeyClicky.dmg (build 75)
+
+## v1.1.5 (Tue, 17 Nov 2026 11:50:29 -0800)
+
+Download: https://github.com/farzaa/clicky-releases/releases/download/v1.1.5/HeyClicky.dmg (build 74)
+
+## v1.1.4 (Mon, 16 Nov 2026 19:57:55 -0800)
+
+Download: https://github.com/farzaa/clicky-releases/releases/download/v1.1.4/HeyClicky.dmg (build 73)
+
+## v1.1.3 (Fri, 06 Nov 2026 22:26:47 -0800)
+
+Download: https://github.com/farzaa/clicky-releases/releases/download/v1.1.3/HeyClicky.dmg (build 71)
+
+## v1.1.2 (Fri, 30 Oct 2026 18:57:14 -0700)
+
+Download: https://github.com/farzaa/clicky-releases/releases/download/v1.1.2/HeyClicky.dmg (build 69)
+
+## v1.1.1 (Fri, 23 Oct 2026 11:10:08 -0700)
+
+Download: https://github.com/farzaa/clicky-releases/releases/download/v1.1.1/HeyClicky.dmg (build 66)
+
+## v1.0.54 (Fri, 23 Oct 2026 10:56:43 -0700)
+
+Download: https://github.com/farzaa/clicky-releases/releases/download/v1.0.54/HeyClicky.dmg (build 65)
+
 ## v1.0.53 — Several accounts per app, and a pile of fixes (Oct 2, 2026)
 
 Download: https://github.com/farzaa/clicky-releases/releases/download/v1.0.53/HeyClicky.dmg (build 64)
